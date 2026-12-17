@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year Ph.D. candidate in Computer Science at the Hong Kong University of Science and Technology (HKUST), and a member of the HKUST NLP Group advised by Professor Junxian He. I received my B.Eng. degree from Shanghai Jiao Tong University (SJTU) in June 2024.
+I am a first-year Ph.D. candidate in Computer Science at the Hong Kong University of Science and Technology (HKUST), and a member of the HKUST NLP Group advised by Professor Junxian He. I received my B.Eng. degree from Shanghai Jiao Tong University (SJTU) in June 2024, and Professor Junxian He also advised me during my undergraduate studies there.
 
 My research focuses on natural language processing and machine learning.
 
