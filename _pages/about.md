@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am **Junteng Liu**, a first-year PhD candidate in Computer Science at the Hong Kong University of Science and Technology (HKUST), where I am a member of the HKUST NLP Group. My PhD supervisor is Professor Junxian He, who also advised me during my undergraduate studies at Shanghai Jiao Tong University.
+I am **Junteng Liu**, a first-year PhD candidate in Computer Science at the Hong Kong University of Science and Technology (HKUST), where I am a member of the HKUST NLP Group, led by my PhD supervisor Professor Junxian He. Professor He also advised me during my undergraduate studies at Shanghai Jiao Tong University.
 
 My research focuses on natural language processing and machine learning.
 
